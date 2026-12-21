@@ -1,0 +1,6 @@
+{
+  "name": "VISHY FITNESS CENTRE",
+  "description": "Your Trust Is Our Strength. Premium fitness centre website and full-stack gym management platform with member, trainer, admin, and 13-layer security operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
